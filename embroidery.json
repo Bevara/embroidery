@@ -1,0 +1,61 @@
+{
+    "name": "embroidery",
+    "version": "1.0.0",
+    "description": "Embroidery reader",
+    "filters": [
+        "embdec"
+    ],
+    "help": "This filter draws the designs of embroidery machines, stitch by stitch: PES, PEC, DST, DSB, U01, EXP, JEF, SEW, XXX, VP3 and HUS files.",
+    "support": [
+        "image"
+    ],
+    "sources": "https://github.com/Bevara/embroidery",
+    "projects": [
+        "gpac"
+    ],
+    "filter_source": {
+        "embdec": "dec_embroidery.c"
+    },
+    "extension": {
+        "pes": "img",
+        "pec": "img",
+        "dst": "img",
+        "dsb": "img",
+        "u01": "img",
+        "exp": "img",
+        "jef": "img",
+        "sew": "img",
+        "xxx": "img",
+        "vp3": "img",
+        "hus": "img"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_minimal_1.0.8",
+        "mm_solver_minimal_1.0.9",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9",
+        "mm_solver_1.0.10",
+        "mm_solver_1.0.11",
+        "mm_solver_1.0.14",
+        "mm_solver_1.0.15",
+        "mm_solver_1.0.17",
+        "mm_solver_1.0.18",
+        "mm_solver_1.0.19"
+    ],
+    "patents": {
+        "status": "royalty-free",
+        "note": "Formats of embroidery machines, documented by free software",
+        "checked": "2026-12-28"
+    },
+    "Format": [
+        "Embroidery"
+    ]
+}
