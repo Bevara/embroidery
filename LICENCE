@@ -1,8 +1,8 @@
 SPDX-License-Identifier: LGPL-2.1-or-later AND MIT
 
-libqoi - QOI image decoder accessor
+embroidery - embroidery reader accessor
 
-This accessor is a combined work: its filter sources come from GPAC, Copyright (c) Telecom Paris, under LGPL-2.1-or-later, adapted by Bevara Technologies, LLC (Copyright (c) 2026 Bevara Technologies, LLC); it statically links qoi.h, Copyright (c) 2021, Dominic Szablewski, under MIT.
+This accessor is a combined work: its filter sources come from GPAC, Copyright (c) Telecom Paris, under LGPL-2.1-or-later, adapted by Bevara Technologies, LLC (Copyright (c) 2026 Bevara Technologies, LLC). The readers and the sets of threads (embroidery.c, threads.h) are written after pyembroidery, by Tatarize, under MIT.
 
 The texts of these licences follow.
 
@@ -514,10 +514,12 @@ necessary.  Here is a sample; alter the names:
 That's all there is to it!
 
 ==============================================================================
-MIT licence (qoi.h)
+MIT License (pyembroidery)
 ==============================================================================
 
-Copyright (c) 2021 Dominic Szablewski
+MIT License
+
+Copyright (c) 2018 
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
